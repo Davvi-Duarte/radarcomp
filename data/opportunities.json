@@ -13,8 +13,8 @@
     "institution": "IFPB",
     "institution_type": "public",
     "job_area": "Informática",
-    "last_notified_hash": "14003f9fa3f8319c70682a78ef2e34dbc94e00a35e660f6e47b1493d1bb2bc89",
-    "last_seen_at": "2026-12-04T08:35:58.404411Z",
+    "last_notified_hash": "82ab5eab069fb85514cdd44e4503059d77c21ac8d3e38a58d4befa34da44b481",
+    "last_seen_at": "2026-12-07T21:52:12.465690Z",
     "metadata": {
       "documents": [
         {
@@ -72,6 +72,20 @@
           "published_at": "2026-12-03T21:52:00",
           "title": "Relação Preliminar de Candidatos Inscritos - Edital 164/2026",
           "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb/inscricoes_confirmadas_164_2026_preliminar.pdf"
+        },
+        {
+          "description": "Divulga a relação final de candidatos inscritos - Edital 164/2026 - Professor substituto",
+          "is_pdf": true,
+          "published_at": "2026-12-07T20:44:00",
+          "title": "Relação Final de Candidatos Inscritos - Edital 164/2026",
+          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb/inscricoes_confirmadas_164_2026_final.pdf"
+        },
+        {
+          "description": "Divulga o Edital nº 170/2026 da Composição da Banca Examinadora (desempenho didático e títulos) referente ao Edital nº 164/2026 – professor substituto",
+          "is_pdf": true,
+          "published_at": "2026-12-07T21:42:00",
+          "title": "Edital 170/2026 de Composição da Banca Examinadora do Edital 164/2026",
+          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb/edital-170_2026-de-divulgacao-da-banca-do-edital-164_2026-prof-substituto.pdf"
         }
       ],
       "llm_confidence": 0.9,
@@ -93,7 +107,7 @@
       "Professor substituto (+25)",
       "Área de Computação (+40)"
     ],
-    "source_hash": "14003f9fa3f8319c70682a78ef2e34dbc94e00a35e660f6e47b1493d1bb2bc89",
+    "source_hash": "82ab5eab069fb85514cdd44e4503059d77c21ac8d3e38a58d4befa34da44b481",
     "source_url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb",
     "state": "PB",
     "status": "WATCHING",
@@ -120,7 +134,7 @@
     "institution_type": "public",
     "job_area": "Informática",
     "last_notified_hash": "782101c00f333f3b747d23df3c1e9307baa0bb9762722fe0b8e484fcb607d74e",
-    "last_seen_at": "2026-12-07T08:07:00.791790Z",
+    "last_seen_at": "2026-12-07T21:52:12.465690Z",
     "metadata": {
       "documents": [],
       "llm_confidence": 0.9,
