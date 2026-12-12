@@ -5,16 +5,16 @@
     "city": null,
     "compatibility_score": 0.0,
     "contract_type": null,
-    "description": "Processo Seletivo Simplificado para contratação de professor substituto de Informática no IFPB.",
+    "description": "Processo Seletivo Simplificado para contratação de professor substituto de Informática no IFPB, regido pelo Edital nº 164/2026.",
     "edital_number": "164/2026",
-    "edital_url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb/edital-164_2026-de-abertura-professor-substituto.pdf",
+    "edital_url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb/edital-164-2026-de-abertura-retificado-pelo-edital-172-professor-substituto.pdf",
     "first_seen_at": "2026-08-24T17:46:44.679671Z",
     "id": "0b8b86b98a61630e6a92",
     "institution": "IFPB",
     "institution_type": "public",
     "job_area": "Informática",
-    "last_notified_hash": "82ab5eab069fb85514cdd44e4503059d77c21ac8d3e38a58d4befa34da44b481",
-    "last_seen_at": "2026-12-07T21:52:12.465690Z",
+    "last_notified_hash": "9681e8055e82244b21f78a9d90a637bde99f20fe6f951c69ab87a50e532336c6",
+    "last_seen_at": "2026-12-12T11:03:43.244720Z",
     "metadata": {
       "documents": [
         {
@@ -86,6 +86,13 @@
           "published_at": "2026-12-07T21:42:00",
           "title": "Edital 170/2026 de Composição da Banca Examinadora do Edital 164/2026",
           "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb/edital-170_2026-de-divulgacao-da-banca-do-edital-164_2026-prof-substituto.pdf"
+        },
+        {
+          "description": "Divulga Edital 164/2026 retificado pelo Edital 172/2026 - Prof. Substituto – referente a ajuste no Item 17. Do Cronograma. As demais condições mantêm-se inalteradas.",
+          "is_pdf": true,
+          "published_at": "2026-12-12T01:42:00",
+          "title": "Edital 164/2026 retificado pelo Edital 172/2026 - Professor Substituto",
+          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb/edital-164-2026-de-abertura-retificado-pelo-edital-172-professor-substituto.pdf"
         }
       ],
       "llm_confidence": 0.9,
@@ -107,7 +114,7 @@
       "Professor substituto (+25)",
       "Área de Computação (+40)"
     ],
-    "source_hash": "82ab5eab069fb85514cdd44e4503059d77c21ac8d3e38a58d4befa34da44b481",
+    "source_hash": "9681e8055e82244b21f78a9d90a637bde99f20fe6f951c69ab87a50e532336c6",
     "source_url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb",
     "state": "PB",
     "status": "WATCHING",
@@ -134,7 +141,7 @@
     "institution_type": "public",
     "job_area": "Informática",
     "last_notified_hash": "782101c00f333f3b747d23df3c1e9307baa0bb9762722fe0b8e484fcb607d74e",
-    "last_seen_at": "2026-12-11T20:50:47.047118Z",
+    "last_seen_at": "2026-12-12T11:03:43.244720Z",
     "metadata": {
       "documents": [],
       "llm_confidence": 0.9,
