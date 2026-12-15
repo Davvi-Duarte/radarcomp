@@ -5,7 +5,7 @@
     "city": null,
     "compatibility_score": 0.0,
     "contract_type": null,
-    "description": "Processo Seletivo Simplificado para contratação de professor substituto de Informática no IFPB, regido pelo Edital nº 164/2026.",
+    "description": "Processo Seletivo Simplificado para contratação de professor substituto de Informática no IFPB.",
     "edital_number": "164/2026",
     "edital_url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb/edital-164-2026-de-abertura-retificado-pelo-edital-172-professor-substituto.pdf",
     "first_seen_at": "2026-08-24T17:46:44.679671Z",
@@ -13,8 +13,8 @@
     "institution": "IFPB",
     "institution_type": "public",
     "job_area": "Informática",
-    "last_notified_hash": "9681e8055e82244b21f78a9d90a637bde99f20fe6f951c69ab87a50e532336c6",
-    "last_seen_at": "2026-12-12T11:03:43.244720Z",
+    "last_notified_hash": "74f9d96d38166f14c23668b3ad27bece53c29d72419828e0a0abb1fc70caff5a",
+    "last_seen_at": "2026-12-15T05:04:13.001958Z",
     "metadata": {
       "documents": [
         {
@@ -93,6 +93,13 @@
           "published_at": "2026-12-12T01:42:00",
           "title": "Edital 164/2026 retificado pelo Edital 172/2026 - Professor Substituto",
           "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb/edital-164-2026-de-abertura-retificado-pelo-edital-172-professor-substituto.pdf"
+        },
+        {
+          "description": "Divulga Edital 176/2026 de Convocação dos candidatos para a realização da Prova de Desempenho Didático (ambiente virtual) do Edital 164/2026, contendo data, hora (local) e turno.",
+          "is_pdf": true,
+          "published_at": "2026-12-14T20:42:00",
+          "title": "Edital 176/2026 - Convocação para a Prova de Desempenho do Edital 164/2026",
+          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb/edital-176_2026-de-convocacao-para-prova-de-desempenho-do-edital-164-2026.pdf"
         }
       ],
       "llm_confidence": 0.9,
@@ -114,7 +121,7 @@
       "Professor substituto (+25)",
       "Área de Computação (+40)"
     ],
-    "source_hash": "9681e8055e82244b21f78a9d90a637bde99f20fe6f951c69ab87a50e532336c6",
+    "source_hash": "74f9d96d38166f14c23668b3ad27bece53c29d72419828e0a0abb1fc70caff5a",
     "source_url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb",
     "state": "PB",
     "status": "WATCHING",
@@ -141,7 +148,7 @@
     "institution_type": "public",
     "job_area": "Informática",
     "last_notified_hash": "782101c00f333f3b747d23df3c1e9307baa0bb9762722fe0b8e484fcb607d74e",
-    "last_seen_at": "2026-12-14T07:51:25.918826Z",
+    "last_seen_at": "2026-12-15T05:04:13.001958Z",
     "metadata": {
       "documents": [],
       "llm_confidence": 0.9,
