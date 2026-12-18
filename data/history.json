@@ -897,5 +897,16 @@
     "opportunity_id": "cd0dd2f5aa7710c30525",
     "source": "IFPB Professor Substituto",
     "timestamp": "2026-12-17T21:12:03.982986Z"
+  },
+  {
+    "details": {
+      "priority": "P0",
+      "score": 165.0,
+      "url": "https://www.ifpb.edu.br/search?Subject=Editais Concurso Público"
+    },
+    "event": "UPDATED",
+    "opportunity_id": "cd0dd2f5aa7710c30525",
+    "source": "IFPB Professor Substituto",
+    "timestamp": "2026-12-18T00:33:08.591469Z"
   }
 ]
