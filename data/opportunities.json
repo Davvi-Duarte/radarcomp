@@ -5,104 +5,174 @@
     "city": null,
     "compatibility_score": 0.0,
     "contract_type": null,
-    "description": "Processo Seletivo Simplificado para contratação de professor substituto de Informática no IFPB.",
-    "edital_number": "164/2026",
-    "edital_url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb/edital-164-2026-de-abertura-retificado-pelo-edital-172-professor-substituto.pdf",
+    "description": "Processo Seletivo Simplificado para contratação de professor substituto nas áreas de Arquitetura, Filosofia, Informática e Moda e Vestuário, regido pelo Edital nº 34/2026 do IFPB.",
+    "edital_number": "34/2026",
+    "edital_url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-34-2026-professor-substituto-do-ifpb/edital-no-34_2026-de-abertura-retificado-pelo-edital-no-37-2026-professor-substituto.pdf",
     "first_seen_at": "2026-08-24T17:46:44.679671Z",
     "id": "0b8b86b98a61630e6a92",
     "institution": "IFPB",
     "institution_type": "public",
     "job_area": "Informática",
-    "last_notified_hash": "74f9d96d38166f14c23668b3ad27bece53c29d72419828e0a0abb1fc70caff5a",
-    "last_seen_at": "2026-12-15T05:04:13.001958Z",
+    "last_notified_hash": "100c1b3c06fdaf334c840871d51b1c9e1337bf4dbabbfc9276884bdda3791ddd",
+    "last_seen_at": "2026-12-18T06:33:41.540212Z",
     "metadata": {
       "documents": [
         {
-          "description": "Divulga o Edital nº 164/2026 de abertura do Processo Seletivo Simplificado, com vistas à contratação de professor substituto de Informática",
+          "description": "Divulga o Edital nº 34/2026 de abertura do Processo Seletivo Simplificado, com vistas à contratação de professor substituto de Arquitetura, Filosofia, Informática e Moda e Vestuário",
           "is_pdf": true,
-          "published_at": "2026-11-18T23:15:00",
-          "title": "Edital nº 164/2026 - Professor Substituto do IFPB",
-          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb/edital-164_2026-de-abertura-professor-substituto.pdf"
+          "published_at": "2026-03-12T18:53:00",
+          "title": "Edital nº 34/2026 - Professor Substituto do IFPB",
+          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-34-2026-professor-substituto-do-ifpb/edital-no-34_2026-de-abertura-professor-substituto.pdf"
         },
         {
-          "description": "ANEXO I - FORMULÁRIO PARA AUTODECLARAÇÃO ÉTNICO-RACIAL",
+          "description": "Formulário para Autodeclaração Étnico-Racial.",
           "is_pdf": true,
-          "published_at": "2026-11-18T23:22:00",
+          "published_at": "2026-03-12T20:06:00",
           "title": "ANEXO I",
-          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb/anexo-i.pdf"
+          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-34-2026-professor-substituto-do-ifpb/anexo-i.pdf"
         },
         {
-          "description": "ANEXO II – MODELO DE DECLARAÇÃO DE PERTENCIMENTO ÉTNICO - INDÍGENA",
+          "description": "Modelo de Declaração de Pertencimento Étnico-Indígena.",
           "is_pdf": true,
-          "published_at": "2026-11-18T23:24:00",
+          "published_at": "2026-03-12T20:08:00",
           "title": "ANEXO II",
-          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb/anexo-ii.pdf"
+          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-34-2026-professor-substituto-do-ifpb/anexo-ii.pdf"
         },
         {
-          "description": "ANEXO III – MODELO DE DECLARAÇÃO DE PERTENCIMENTO ÉTNICO – QUILOMBOLA",
+          "description": "Modelo de Declaração de Pertencimento Étnico-Quilombola.",
           "is_pdf": true,
-          "published_at": "2026-11-18T23:24:00",
+          "published_at": "2026-03-12T20:14:00",
           "title": "ANEXO III",
-          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb/anexo-iii.pdf"
+          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-34-2026-professor-substituto-do-ifpb/anexo-iii.pdf"
         },
         {
-          "description": "ANEXO IV - AUTODECLARAÇÃO DE PONTUAÇÃO",
+          "description": "Autodeclaração de Pontuação para Prova de Títulos.",
           "is_pdf": true,
-          "published_at": "2026-11-18T23:25:00",
+          "published_at": "2026-03-12T20:16:00",
           "title": "ANEXO IV",
-          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb/anexo-iv.pdf"
+          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-34-2026-professor-substituto-do-ifpb/anexo-iv.pdf"
         },
         {
           "description": "",
           "is_pdf": false,
-          "published_at": "2026-11-25T21:18:00",
+          "published_at": "2026-03-12T20:24:00",
           "title": "Sistema de Inscrições",
-          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb/sistema-de-inscricoes"
+          "url": "https://concursos.ifpb.edu.br/"
         },
         {
-          "description": "Divulgação da relação de candidatos com pedidos de isenção de pagamento de inscrição deferidos e indeferidos (arquivo único em pdf) – emitidos pelo MDS/SISTAC em 25/11/2026 - Edital 164/2026 – professor substituto.",
+          "description": "Divulga Edital nº 34/2026 retificado pelo Edital nº 37/2026 - Prof. Substituto – referente a ajuste no Item 2. Quadro I (destaques em amarelo). As demais condições mantêm-se inalteradas.",
           "is_pdf": true,
-          "published_at": "2026-11-25T21:19:00",
-          "title": "Pedidos de Isenção Deferidos e Indeferidos - Edital 164/2026",
-          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb/pedidos_isencao_deferidos_indeferidos_164_2026.pdf"
+          "published_at": "2026-03-13T13:24:00",
+          "title": "Edital nº 34/2026 retificado pelo Edital nº 37/2026 - Professor Substituto",
+          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-34-2026-professor-substituto-do-ifpb/edital-no-34_2026-de-abertura-retificado-pelo-edital-no-37-2026-professor-substituto.pdf"
         },
         {
-          "description": "Divulga a relação preliminar de candidatos inscritos - Edital 164/2026 - Professor substituto",
+          "description": "Divulgação da relação de candidatos com pedidos de isenção de pagamento de inscrição deferidos e indeferidos (arquivo único em pdf) – emitidos pelo MDS/SISTAC em 15/03/2026 - Edital nº 34/2026 – professor substituto.",
           "is_pdf": true,
-          "published_at": "2026-12-03T21:52:00",
-          "title": "Relação Preliminar de Candidatos Inscritos - Edital 164/2026",
-          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb/inscricoes_confirmadas_164_2026_preliminar.pdf"
+          "published_at": "2026-03-17T13:07:00",
+          "title": "Pedidos de Isenção Deferidos e Indeferidos - Edital nº 34/2026",
+          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-34-2026-professor-substituto-do-ifpb/pedidos_isencao_deferidos_e_indeferido_34_2026.pdf"
         },
         {
-          "description": "Divulga a relação final de candidatos inscritos - Edital 164/2026 - Professor substituto",
+          "description": "Divulga a relação preliminar de candidatos inscritos - Edital nº 34/2026 - Professor substituto",
           "is_pdf": true,
-          "published_at": "2026-12-07T20:44:00",
-          "title": "Relação Final de Candidatos Inscritos - Edital 164/2026",
-          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb/inscricoes_confirmadas_164_2026_final.pdf"
+          "published_at": "2026-03-20T18:43:00",
+          "title": "Relação Preliminar de Candidatos Inscritos - Edital nº 34/2026",
+          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-34-2026-professor-substituto-do-ifpb/inscricoes_confirmadas_34_2026_preliminar.pdf"
         },
         {
-          "description": "Divulga o Edital nº 170/2026 da Composição da Banca Examinadora (desempenho didático e títulos) referente ao Edital nº 164/2026 – professor substituto",
+          "description": "Divulga a relação final de candidatos inscritos - Edital nº 34/2026 - Professor substituto",
           "is_pdf": true,
-          "published_at": "2026-12-07T21:42:00",
-          "title": "Edital 170/2026 de Composição da Banca Examinadora do Edital 164/2026",
-          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb/edital-170_2026-de-divulgacao-da-banca-do-edital-164_2026-prof-substituto.pdf"
+          "published_at": "2026-03-23T15:56:00",
+          "title": "Relação Final de Candidatos Inscritos - Edital nº 34/2026",
+          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-34-2026-professor-substituto-do-ifpb/inscricoes_confirmadas_34_2026_final.pdf"
         },
         {
-          "description": "Divulga Edital 164/2026 retificado pelo Edital 172/2026 - Prof. Substituto – referente a ajuste no Item 17. Do Cronograma. As demais condições mantêm-se inalteradas.",
+          "description": "Divulga o Edital nº 41/2026 da Composição das Bancas Examinadoras (desempenho didático e títulos) referente ao Edital nº 34/2026 – professor substituto",
           "is_pdf": true,
-          "published_at": "2026-12-12T01:42:00",
-          "title": "Edital 164/2026 retificado pelo Edital 172/2026 - Professor Substituto",
-          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb/edital-164-2026-de-abertura-retificado-pelo-edital-172-professor-substituto.pdf"
+          "published_at": "2026-03-24T11:17:00",
+          "title": "Edital nº 41/2026 de Composição da Banca Examinadora do Edital n° 34/2026",
+          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-34-2026-professor-substituto-do-ifpb/edital-41_2026-de-divulgacao-das-bancas-do-edital-34_2026-prof-substituto.pdf"
         },
         {
-          "description": "Divulga Edital 176/2026 de Convocação dos candidatos para a realização da Prova de Desempenho Didático (ambiente virtual) do Edital 164/2026, contendo data, hora (local) e turno.",
+          "description": "Divulga o Edital nº 46/2026 da Recomposição da Banca Examinadora (desempenho didático e títulos) do Código 3 - Informática, referente ao Edital nº 34/2026 – professor substituto",
           "is_pdf": true,
-          "published_at": "2026-12-14T20:42:00",
-          "title": "Edital 176/2026 - Convocação para a Prova de Desempenho do Edital 164/2026",
-          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb/edital-176_2026-de-convocacao-para-prova-de-desempenho-do-edital-164-2026.pdf"
+          "published_at": "2026-03-26T16:12:00",
+          "title": "Edital nº 46/2026 de Recomposição da Banca Examinadora do Edital n° 34/2026",
+          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-34-2026-professor-substituto-do-ifpb/edital-46_2026-de-divulgacao-das-bancas-do-edital-34_2026-prof-substituto.pdf"
+        },
+        {
+          "description": "Divulga Edital nº 47/2026 de Convocação dos candidatos para a realização da Prova de Desempenho Didático (ambiente virtual) do Edital nº 34/2026, contendo data, hora (local) e turno.",
+          "is_pdf": true,
+          "published_at": "2026-03-27T18:19:00",
+          "title": "Edital nº 47/2026 - Convocação para a Prova de Desempenho do Edital nº 34/2026",
+          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-34-2026-professor-substituto-do-ifpb/edital-47_2026-de-convocacao-para-prova-de-desempenho-do-edital-34_2026.pdf"
+        },
+        {
+          "description": "Divulga o Edital nº 50/2026 da Recomposição da Banca Examinadora (desempenho didático e títulos) do Código 1 - Arquitetura, referente ao Edital nº 34/2026 – professor substituto",
+          "is_pdf": true,
+          "published_at": "2026-03-27T23:31:00",
+          "title": "Edital nº 50/2026 de Recomposição da Banca Examinadora do Edital n° 34/2026",
+          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-34-2026-professor-substituto-do-ifpb/edital-50_2026-de-divulgacao-das-bancas-do-edital-34_2026-prof-substituto.pdf"
+        },
+        {
+          "description": "Divulgação do resultado preliminar da prova de desempenho didático - Edital 34/2026 - ampla concorrência e PPIQ - habilitados, eliminados e reprovados (arquivo único em pdf).",
+          "is_pdf": true,
+          "published_at": "2026-04-11T01:06:00",
+          "title": "Resultado Preliminar da Prova de Desempenho Didático do Edital nº 34/2026",
+          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-34-2026-professor-substituto-do-ifpb/resultado_preliminar-desempenho_ampla_ppiq.pdf"
+        },
+        {
+          "description": "Divulgação do resultado final da prova de desempenho didático - Edital 34/2026 - ampla concorrência e PPIQ - habilitados, eliminados e reprovados (arquivo único em pdf).",
+          "is_pdf": true,
+          "published_at": "2026-04-16T01:07:00",
+          "title": "Resultado Final da Prova de Desempenho Didático do Edital nº 34/2026",
+          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-34-2026-professor-substituto-do-ifpb/resultado_final_desempenho_amplaeppiq.pdf"
+        },
+        {
+          "description": "Edital nº 62/2026 de Convocação para envio do currículo lattes e prova de títulos do Edital nº 34/2026,",
+          "is_pdf": true,
+          "published_at": "2026-04-16T02:19:00",
+          "title": "Divulga Edital nº 62/2026 de Convocação dos candidatos aptos para o envio de Currículo Lattes e Prova de Títulos do Edital nº 34/2026",
+          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-34-2026-professor-substituto-do-ifpb/edital-62-2026-convocacao-para-envio-de-titulos-edital-34-2026.pdf"
+        },
+        {
+          "description": "Divulga Edital nº 65/2026 de Convocação de Verificação da Veracidade da Autodeclaração com dia, hora e local, para os candidatos autodeclarados PPIQ no Edital nº 34/2026.",
+          "is_pdf": true,
+          "published_at": "2026-04-23T18:03:00",
+          "title": "Edital nº 65/2026 de Convocação para Heteroidentificação - Edital nº 34/2026",
+          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-34-2026-professor-substituto-do-ifpb/edital-65_2026-convocacao-para-heteroidentificacao.pdf"
+        },
+        {
+          "description": "Divulgação do resultado preliminar da prova de títulos - Edital nº 34/2026 (arquivo único em pdf)",
+          "is_pdf": true,
+          "published_at": "2026-04-23T22:55:00",
+          "title": "Resultado Preliminar da Prova de Títulos - Edital nº 34/2026",
+          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-34-2026-professor-substituto-do-ifpb/resultado-titulos_preliminar-ed34-2026.pdf"
+        },
+        {
+          "description": "Divulga o resultado da verificação de veracidade da Autodeclaração dos candidatos PPIQ - Edital nº 34/2026 (arquivo em pdf)",
+          "is_pdf": true,
+          "published_at": "2026-04-28T11:29:00",
+          "title": "Resultado da verificação de veracidade de autodeclaração do Edital nº 34/2026",
+          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-34-2026-professor-substituto-do-ifpb/resultado-da-heteroidentificacao-edital-34_2026.pdf"
+        },
+        {
+          "description": "Divulgação do resultado final da prova de títulos - Edital nº 34/2026 (arquivo único em pdf)",
+          "is_pdf": true,
+          "published_at": "2026-04-28T11:46:00",
+          "title": "Resultado Final da Prova de Títulos - Edital nº 34/2026",
+          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-34-2026-professor-substituto-do-ifpb/resultado_final-titulos.pdf"
+        },
+        {
+          "description": "Divulgação do resultado final - Edital nº 34/2026 (Ampla Concorrência e PPIQ) - arquivo único em pdf",
+          "is_pdf": true,
+          "published_at": "2026-05-03T17:56:00",
+          "title": "Resultado Final - Edital nº 34/2025",
+          "url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-34-2026-professor-substituto-do-ifpb/resultado_final-ampla_ppiq.pdf"
         }
       ],
-      "llm_confidence": 0.9,
+      "llm_confidence": 0.8,
       "source_kind": "ifpb_professor_substituto"
     },
     "minimum_degree": null,
@@ -121,13 +191,13 @@
       "Professor substituto (+25)",
       "Área de Computação (+40)"
     ],
-    "source_hash": "74f9d96d38166f14c23668b3ad27bece53c29d72419828e0a0abb1fc70caff5a",
+    "source_hash": "100c1b3c06fdaf334c840871d51b1c9e1337bf4dbabbfc9276884bdda3791ddd",
     "source_url": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb",
     "state": "PB",
     "status": "WATCHING",
     "strategic_score": 165.0,
     "technologies": [],
-    "title": "Edital nº 164/2026 - Professor Substituto do IFPB",
+    "title": "Edital nº 34/2026 - Professor Substituto do IFPB",
     "total_score": 165.0,
     "urgency_score": 0.0,
     "work_mode": null,
@@ -148,7 +218,7 @@
     "institution_type": "public",
     "job_area": "Informática",
     "last_notified_hash": "782101c00f333f3b747d23df3c1e9307baa0bb9762722fe0b8e484fcb607d74e",
-    "last_seen_at": "2026-12-18T00:33:08.591469Z",
+    "last_seen_at": "2026-12-18T06:33:41.540212Z",
     "metadata": {
       "documents": [],
       "llm_confidence": 0.9,
